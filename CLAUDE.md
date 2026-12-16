@@ -50,7 +50,7 @@ Single-file Flask app. Key design decisions:
 ### MoleditPy Plugin (`moleditpy_plugin/molibrary_plugin.py`)
 A single-file PySide6 dialog plugin for MoleditPy. Installed by copying into `~/.moleditpy/plugins/`.
 
-Version 2 targets MoleditPy 5 and supports Python 3.9–3.14. The web app remains
+Version 2 targets MoleditPy 5 and supports Python 3.9 and later. The web app remains
 Python 3.10+. Install `requirements-plugin.txt` and `pytest-qt` to run the real
 PySide6 tests, with `QT_API=pyside6`, `PYTEST_QT_API=pyside6` and
 `QT_QPA_PLATFORM=offscreen`. CI accepts `moleditpy_ref` (branch, tag or full SHA)

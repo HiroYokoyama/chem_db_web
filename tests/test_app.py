@@ -996,7 +996,7 @@ class TestApiAddCompound:
 class TestVersionInfo:
     def test_version_constant_exists(self):
         from molibrary.app import VERSION
-        assert VERSION == "2.0.0"
+        assert VERSION == "2.0.1"
 
     def test_version_shown_in_footer(self, client):
         from molibrary.app import VERSION
