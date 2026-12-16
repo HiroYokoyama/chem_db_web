@@ -35,12 +35,12 @@ from PySide6.QtWidgets import (
 )
 
 PLUGIN_NAME        = "Molibrary Browser"
-PLUGIN_VERSION     = "2.0.0"
+PLUGIN_VERSION     = "2.0.1"
 PLUGIN_AUTHOR      = "HiroYokoyama"
 PLUGIN_DESCRIPTION = "Standalone intranet chemistry structure and protocol database. Connects MoleditPy to a local Molibrary server for structure searching and importing."
 PLUGIN_CATEGORY    = "Database"
 PLUGIN_SUPPORTED_MOLEDITPY_VERSION = ">=5.0.0, <6.0.0"
-PLUGIN_SUPPORTED_PYTHON_VERSION = ">=3.9, <3.15"
+PLUGIN_SUPPORTED_PYTHON_VERSION = ">=3.9"
 PLUGIN_SUPPORTED_OS = ["Windows", "macOS", "Linux", "WSL"]
 PLUGIN_DEPENDENCIES = []
 

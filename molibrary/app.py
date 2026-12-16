@@ -19,7 +19,7 @@ try:
 except ImportError:
     RDKIT = False
 
-VERSION = "2.0.0"
+VERSION = "2.0.1"
 
 PDF_TYPES = ['NMR', 'MS', 'IR', 'UV-Vis', 'X-ray', 'Protocol', 'Report', 'Other']
 

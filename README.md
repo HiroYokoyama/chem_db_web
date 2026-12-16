@@ -107,7 +107,7 @@ start.bat --port 8080
 `molibrary_plugin.py` connects MoleditPy to a running Molibrary server.
 
 Version 2.0.0 uses **PySide6** and supports **MoleditPy >=5.0.0, <6.0.0**.
-The plugin supports Python 3.9–3.14; the separate web server retains its Python
+The plugin supports Python 3.9 and later; the separate web server retains its Python
 3.10+ requirement. Install the plugin into the MoleditPy environment, which
 already supplies PySide6 and RDKit. Existing 1.x plugin releases use PyQt6 and
 remain intended for MoleditPy 4.
